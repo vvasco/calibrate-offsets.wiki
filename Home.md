@@ -1,1 +1,3 @@
-Welcome to the calibrate-offsets wiki!
+Welcome to the calibrate-offsets wiki[^1]!
+
+[^1]: test
